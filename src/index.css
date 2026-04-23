@@ -1,0 +1,223 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 250 100% 97%;
+    --foreground: 224 71% 4%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 224 71% 4%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 224 71% 4%;
+
+    --primary: 262 83% 58%;
+    --primary-foreground: 210 20% 98%;
+    --primary-glow: 262 100% 75%;
+
+    --secondary: 220 14.3% 95.9%;
+    --secondary-foreground: 220 8.9% 46.1%;
+
+    --muted: 220 14.3% 95.9%;
+    --muted-foreground: 220 8.9% 46.1%;
+
+    --accent: 220 14.3% 95.9%;
+    --accent-foreground: 220 8.9% 46.1%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 20% 98%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 262 83% 58%;
+
+    /* Priority Colors */
+    --priority-critical: 0 84% 60%; /* Red */
+    --priority-high: 25 95% 53%; /* Orange */
+    --priority-normal: 221 83% 53%; /* Blue */
+    --priority-low: 215 20% 65%; /* Slate */
+
+    /* Status Colors */
+    --status-new: 217 91% 60%;
+    --status-progress: 262 83% 58%;
+    --status-hold: 25 95% 53%;
+    --status-testing: 45 93% 47%;
+    --status-completed: 142 71% 45%;
+
+    /* Success & Warning */
+    --success: 142 71% 45%;
+    --success-foreground: 355 85% 97%;
+    --warning: 45 93% 47%;
+    --warning-foreground: 26 83% 14%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(262 83% 58%), hsl(262 100% 75%));
+    --gradient-success: linear-gradient(135deg, hsl(142 71% 45%), hsl(142 85% 60%));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(220 14% 96%));
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(220 43% 11% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(220 43% 11% / 0.1), 0 2px 4px -1px hsl(220 43% 11% / 0.06);
+    --shadow-lg: 0 10px 15px -3px hsl(220 43% 11% / 0.1), 0 4px 6px -2px hsl(220 43% 11% / 0.05);
+    --shadow-glow: 0 0 20px hsl(262 83% 58% / 0.3);
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html, body, #root {
+    height: 100%;
+    width: 100%;
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    margin: 0;
+    overflow-x: hidden;
+  }
+}
+
+@layer utilities {
+  /* Priority Badge Colors */
+  .bg-priority-critical {
+    background-color: hsl(var(--priority-critical));
+  }
+  .border-priority-critical {
+    border-color: hsl(var(--priority-critical));
+  }
+  .bg-priority-high {
+    background-color: hsl(var(--priority-high));
+  }
+  .border-priority-high {
+    border-color: hsl(var(--priority-high));
+  }
+  .bg-priority-normal {
+    background-color: hsl(var(--priority-normal));
+  }
+  .border-priority-normal {
+    border-color: hsl(var(--priority-normal));
+  }
+  .bg-priority-low {
+    background-color: hsl(var(--priority-low));
+  }
+  .border-priority-low {
+    border-color: hsl(var(--priority-low));
+  }
+
+  /* Status Badge Colors */
+  .bg-status-new {
+    background-color: hsl(var(--status-new));
+  }
+  .border-status-new {
+    border-color: hsl(var(--status-new));
+  }
+  .bg-status-progress {
+    background-color: hsl(var(--status-progress));
+  }
+  .border-status-progress {
+    border-color: hsl(var(--status-progress));
+  }
+  .bg-status-hold {
+    background-color: hsl(var(--status-hold));
+  }
+  .border-status-hold {
+    border-color: hsl(var(--status-hold));
+  }
+  .bg-status-testing {
+    background-color: hsl(var(--status-testing));
+  }
+  .border-status-testing {
+    border-color: hsl(var(--status-testing));
+  }
+  .bg-status-completed {
+    background-color: hsl(var(--status-completed));
+  }
+  .border-status-completed {
+    border-color: hsl(var(--status-completed));
+  }
+
+  /* Gradient utilities */
+  .bg-gradient-primary {
+    background: var(--gradient-primary);
+  }
+  .bg-gradient-success {
+    background: var(--gradient-success);
+  }
+  .bg-gradient-card {
+    background: var(--gradient-card);
+  }
+
+  /* Animation utilities */
+  .animate-glow {
+    animation: glow 2s ease-in-out infinite;
+  }
+}

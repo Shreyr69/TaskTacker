@@ -1,0 +1,28 @@
+warning: in the working copy of 'DEPLOYMENT.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/layout/AppSidebar.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/layout/Header.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/tasks/DailyLogForm.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/utils.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/AdminTasksPage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/AuthPage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/AvailableTasksPage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/CreateTaskPage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/Index.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/MyTasksPage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/ProfilePage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/TasksPage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/UsersPage.tsx', LF will be replaced by CRLF the next time Git touches it
+DEPLOYMENT.md
+src/components/layout/AppSidebar.tsx
+src/components/layout/Header.tsx
+src/components/tasks/DailyLogForm.tsx
+src/lib/utils.ts
+src/pages/AdminTasksPage.tsx
+src/pages/AuthPage.tsx
+src/pages/AvailableTasksPage.tsx
+src/pages/CreateTaskPage.tsx
+src/pages/Index.tsx
+src/pages/MyTasksPage.tsx
+src/pages/ProfilePage.tsx
+src/pages/TasksPage.tsx
+src/pages/UsersPage.tsx
